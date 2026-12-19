@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-canvas: #F6F6F3;
+  --color-surface: #FFFFFF;
+  --color-surface-subtle: #EEEEE9;
+  --color-line: #DCDBD3;
+  --color-line-strong: #C4C2B7;
+
+  --color-ink: #16181A;
+  --color-ink-muted: #52575E;
+  --color-ink-subtle: #6E737A;
+
+  --color-rail: #1B4D7A;
+  --color-rail-dark: #13395B;
+  --color-rail-soft: #EBF2F8;
+
+  --color-bus: #2F3E4E;
+  --color-bus-soft: #ECEFF2;
+
+  --color-safety: #14534B;
+  --color-safety-soft: #E8F2F0;
+
+  --color-amber-signal: #A85507;
+  --color-amber-soft: #FCF4E8;
+  --color-crimson-signal: #9B2226;
+  --color-crimson-soft: #FBEFEF;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+
+  button, a, input, select {
+    outline-offset: 2px;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-rail);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.reading-measure {
+  max-width: 68ch;
+}
+
+.drop-cap::first-letter {
+  font-family: var(--font-serif);
+  font-size: 3.15rem;
+  line-height: 0.86;
+  font-weight: 500;
+  float: left;
+  margin-right: 0.55rem;
+  margin-top: 0.22rem;
+  color: var(--color-ink);
+}
+
+/* Custom subtle scrollbars for tables and drawers */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #CFCDC3;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B4B1A5;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Wayline Transit Monograph",
+  "description": "An interactive engineering monograph covering twelve multidisciplinary urban bus and intercity rail briefs, complete with interactive design simulators, quantitative specifications, and an actionable implementation checklist.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
